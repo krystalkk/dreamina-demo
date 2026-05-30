@@ -2,7 +2,7 @@
 
 一个即梦风格的可视化 Agent demo：从 `skill 市场` 打开任务图，上传图片对象，修改动作、约束、目标和 skill 节点，然后调用 Seedream 生成电商海报。
 
-## 5 分钟本地启动
+## 快速本地启动
 
 ### 1. 准备 Node.js
 
@@ -42,7 +42,7 @@ cp .env.example .env
 open -e .env
 ```
 
-如果你不用 macOS，也可以直接用 VS Code 或任意文本编辑器打开项目根目录下的 `.env` 文件。
+如果不用 macOS，也可以直接用 VS Code 或任意文本编辑器打开项目根目录下的 `.env` 文件。
 
 把里面改成下面这样：
 
@@ -52,7 +52,7 @@ SEEDREAM_MODEL_ID="doubao-seedream-5-0-lite-260128"
 PORT=8787
 ```
 
-例如你的 key 是 `ark-xxxx`，就写成：
+例如 key 是 `ark-xxxx`，就写成：
 
 ```sh
 ARK_API_KEY="ark-xxxx"
@@ -74,7 +74,7 @@ npm run dev
 http://127.0.0.1:5173
 ```
 
-如果 `5173` 被占用，Vite 会自动给你一个新地址，比如 `http://127.0.0.1:5174`，打开终端里显示的那个地址即可。
+如果 `5173` 被占用，Vite 会自动给一个新地址，比如 `http://127.0.0.1:5174`，打开终端里显示的那个地址即可。
 
 ### 6. 开始使用
 
@@ -119,7 +119,7 @@ ARK_API_KEY="你的 Ark API Key" node scripts/seedream-probe.mjs --mode multi
 outputs/seedream-probe/
 ```
 
-## 常见问题
+## 可能的问题
 
 ### 点击开始生成后提示缺少 ARK_API_KEY
 
